@@ -1,6 +1,6 @@
 {
   "latestVersionCode": 2,
   "latestVersionName": "1.1",
-  "changelog": "• Voice ID lock & AFK wake-word\n• Faster Live AI replies\n• Quick controls (Sound, Mute, DND, Wi-Fi, Bluetooth, Hotspot)\n• Google Drive auto-backup & restore",
-  "updateUrl": "https://github.com/shivsingh-tech/Arther-updates/releases/latest"
+  "changelog": "• Voice ID lock & AFK wake-word\n• In-app updater\n• Quick controls & Drive backup",
+  "apkUrl": "https://github.com/shivsingh-tech/Arther-updates/releases/download/v1.1/app-release.apk"
 }
