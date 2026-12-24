@@ -1,6 +1,6 @@
 {
-  "latestVersionCode": 2,
-  "latestVersionName": "1.1",
-  "changelog": "• Voice ID lock & AFK wake-word\n• In-app updater\n• Quick controls & Drive backup",
-  "apkUrl": "https://github.com/shivsingh-tech/Arther-updates/releases/download/v1.1/Arther.apk"
+  "latestVersionCode": 3,
+  "latestVersionName": "1.1.9",
+  "changelog": "• Direct Wi-Fi, Bluetooth, DND & Screen Cast toggles\n• Voice ID required on Live Voice & Floating Orb (after API key)\n• Calibrated speaker lock & modern biometric Voice ID UI\n• Fixed MainActivity crash & cleaner Local Engine message",
+  "apkUrl": "https://github.com/shivsingh-tech/Arther-updates/releases/download/v1.1.9/Arther.apk"
 }
